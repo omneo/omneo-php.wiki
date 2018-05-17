@@ -1,10 +1,10 @@
 ### User Guide
 
 - [Getting started](/omneo/omneo-php/wiki)
-- [Using modules](/omneo/omneo-php/wiki/Using-modules)
-- [Using constraints](/omneo/omneo-php/wiki/Using-constraints)
-- [Using entities](/omneo/omneo-php/wiki/Using-entities)
-- [Verifying requests](/omneo/omneo-php/wiki/Verifying-requests)
+- [Using modules](/omneo/omneo-php/wiki/using-modules)
+- [Using constraints](/omneo/omneo-php/wiki/using-constraints)
+- [Using entities](/omneo/omneo-php/wiki/using-entities)
+- [Verifying requests](/omneo/omneo-php/wiki/verifying-requests)
 
 ### API Reference
 
