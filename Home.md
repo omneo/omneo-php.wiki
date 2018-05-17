@@ -1,7 +1,7 @@
 Omneo PHP is a PHP client library for the Omneo API service. It allows developers to easily integrate Omneo with their PHP applications.
 
 - [Prerequisites](#prerequisites)
-- [Quickstart](#quickstart)
+- [Quickstart](#quickstart) ([Plain PHP](#plain-php) or [Laravel](#laravel))
 - [Contributing](#contributing)
 
 ## Prerequisites
