@@ -1,5 +1,9 @@
 Request verification allows you to confirm that it's Omneo sending your plugin a HTTP request. Without this, your plugin is vulnerable to attack.
 
+- [Verification process](#verification-process)
+- [Using with plain PHP](#using-with-plain-php)
+- [Using with Laravel](#using-with-laravel)
+
 ## Verification process
 
 If your plugin is going to receive webhook or trigger requests from Omneo, you will need a mechanism of verifying the request to ensure it's actually from Omneo. Without request verification, your app could be vulnerable to request spoofing.
