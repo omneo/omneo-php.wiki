@@ -1,5 +1,8 @@
 For ease-of-use, the client is organised into a series of modules. Each module contains a series of public methods to interact with.
 
+- [Accessing a module](#accessing-a-module)
+- [BREAD structure](#bread-structure)
+
 ## Accessing a module
 
 All modules are accessed by calling their respective accessor method on the `Omneo\Client` instance.
