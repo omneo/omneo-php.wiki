@@ -1,5 +1,9 @@
 Often, you will not want to fetch every single instance of an entity for a particular collection but will want to constrain your result to a certain query. This can be achieved using a constraint.
 
+- [Column constraint](#column-constraint)
+- [Search constraint](#search-constraint)
+- [Operator reference](#operator-reference)
+
 ## Column constraint
 
 Constraints can be applied against any column supported by the endpoint. By default, they will use an equals operator but this can be configured (see reference below).
